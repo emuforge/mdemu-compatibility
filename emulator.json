@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "mdemu",
+  "system": "megadrive",
+  "system_name": "Mega Drive / Genesis",
+  "about": "A Mega Drive / Genesis emulator in Rust.",
+  "source": "emuforge/mdemu",
+  "docs": "/mdemu/",
+  "media": "/mdemu-compatibility/"
+}
