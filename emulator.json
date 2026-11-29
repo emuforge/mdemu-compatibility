@@ -3,7 +3,7 @@
   "id": "mdemu",
   "system": "megadrive",
   "system_name": "Mega Drive / Genesis",
-  "about": "A Mega Drive / Genesis emulator in Rust, with no BIOS. The 32X and the Mega CD are planned.",
+  "about": "A Mega Drive / Genesis emulator in Rust, with the 32X and no BIOS. The Mega CD is planned.",
   "source": "emuforge/mdemu",
   "docs": "/mdemu/",
   "media": "/mdemu-compatibility/"
