@@ -3,7 +3,7 @@
   "id": "mdemu",
   "system": "megadrive",
   "system_name": "Mega Drive / Genesis",
-  "about": "A Mega Drive / Genesis, Mega CD and 32X emulator in Rust. It needs no BIOS or boot ROM: it has its own.",
+  "about": "A Mega Drive / Genesis, Mega CD and 32X emulator in Rust. It has its own Mega CD BIOS and 32X boot code, so no BIOS file is needed.",
   "source": "emuforge/mdemu",
   "docs": "/mdemu/",
   "media": "/mdemu-compatibility/"
